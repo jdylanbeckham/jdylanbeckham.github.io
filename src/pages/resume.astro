@@ -5,214 +5,522 @@ import { Link } from 'accessible-astro-components'
 
 <DefaultLayout
   title="Resume"
-  description="Resume of J. Dylan Beckham, PMP — project management, program delivery, operational governance, and business analytics."
+  description="Resume of J. Dylan Beckham — PMP-certified project management and analytics professional with experience in procurement, commercial operations, financial analysis, business intelligence, and controlled project delivery."
 >
-  <section class="resume-page my-16 md:my-24">
+  <section class="my-24">
     <div class="container">
-      <div class="resume-document mx-auto">
-        <header class="resume-header">
-          <h1 class="resume-name">
-            J. Dylan Beckham, <span class="text-gradient">PMP</span>
-          </h1>
+      <div class="mx-auto max-w-5xl">
+        <p class="mb-4 text-lg font-semibold">Resume</p>
 
-          <div class="resume-contact" aria-label="Contact information">
-            <span>Euless, TX</span>
-            <a href="tel:+14697060251">(469) 706-0251</a>
-            <a href="mailto:contact@jdylanbeckham.com">contact@jdylanbeckham.com</a>
+        <h1 class="mb-8 text-5xl font-bold leading-tight md:text-7xl">
+          J. Dylan Beckham,
+          <span class="text-gradient"> PMP</span>
+        </h1>
+
+        <p class="mb-4 text-xl">
+          Euless, Texas
+        </p>
+
+        <p class="mb-10 max-w-4xl text-xl leading-relaxed">
+          PMP-certified project management and analytics professional with
+          10 years of experience translating business objectives into structured
+          delivery, managing concurrent initiatives, and applying data to
+          procurement, commercial operations, and financial decision-making.
+          <br />
+          <br />
+          <a href="/j-dylan-beckham-resume.pdf" download>
+            Download Resume (PDF)
+          </a>
+        </p>
+
+        <div class="flex flex-col gap-3 min-[500px]:flex-row">
+          <Link
+            href="/contact"
+            isButton
+            type="primary"
+            animateOnHover
+            animationType="boop"
+          >
+            Contact Me
+          </Link>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-8 text-3xl font-bold md:text-5xl">
+          Professional Summary
+        </h2>
+
+        <p class="max-w-4xl text-xl leading-relaxed">
+          Combines hands-on procurement and asset management experience with
+          business intelligence, statistical modeling, and formal project
+          controls. Develops structured approaches to acquisition, pricing,
+          inventory optimization, financial performance, requirements
+          definition, and operational reporting. Technical project experience
+          includes multi-source data reconciliation, SQL transformations in
+          BigQuery, interactive Tableau reporting, and reproducible Python
+          predictive modeling. Currently pursuing an M.S. in Business Analytics
+          at the University of North Texas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-8 text-3xl font-bold md:text-5xl">
+          Core Competencies
+        </h2>
+
+        <div class="grid grid-cols-1 gap-x-12 gap-y-4 text-lg md:grid-cols-2">
+          <p>Procurement &amp; Acquisition Analysis</p>
+          <p>Pricing, Cost &amp; Financial Analysis</p>
+          <p>Inventory Management &amp; Forecasting</p>
+          <p>KPI Reporting &amp; Performance Measurement</p>
+          <p>Data Integration &amp; SQL Transformation</p>
+          <p>Data Quality, Validation &amp; Reconciliation</p>
+          <p>Statistical Analysis &amp; Predictive Modeling</p>
+          <p>Business Intelligence &amp; Dashboard Development</p>
+          <p>Requirements Gathering &amp; Documentation</p>
+          <p>Process Improvement &amp; Workflow Automation</p>
+          <p>Stakeholder &amp; Vendor Coordination</p>
+          <p>Scope, Schedule &amp; Cost Control</p>
+          <p>Risk, Issue, Dependency &amp; Change Management</p>
+          <p>Waterfall &amp; Agile Project Delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-10 text-3xl font-bold md:text-5xl">
+          Technical Skills
+        </h2>
+
+        <div class="space-y-8">
+          <div>
+            <h3 class="mb-3 text-2xl font-bold">Data &amp; Analytics</h3>
+            <p class="text-lg leading-relaxed">
+              Python (pandas, NumPy) • SQL • Google BigQuery • Google Cloud •
+              Microsoft Excel (VLOOKUP, pivot tables) • Jupyter Notebook •
+              OpenRefine • Data Extraction • Data Cleaning &amp; Preprocessing •
+              Data Integration • Data Validation &amp; Reconciliation
+            </p>
           </div>
 
-          <div class="resume-contact">
-            <a href="https://jdylanbeckham.com/">jdylanbeckham.com</a>
-            <a href="https://www.linkedin.com/in/jdylanbeckham">LinkedIn</a>
+          <div>
+            <h3 class="mb-3 text-2xl font-bold">Business Intelligence &amp; Reporting</h3>
+            <p class="text-lg leading-relaxed">
+              Tableau • Looker Studio • Excel Modeling • KPI Reporting •
+              Financial &amp; Operational Reporting • Forecasting •
+              Data Visualization • Dashboard Design • Pricing &amp; Inventory Analysis
+            </p>
           </div>
 
-          <div class="resume-actions">
-            <a class="resume-download" href="/j-dylan-beckham-resume.pdf" download>
-              Download Resume (PDF)
-            </a>
-            <Link
-              href="/contact"
-              isButton
-              type="primary"
-              animateOnHover
-              animationType="boop"
-            >
-              Contact Me
-            </Link>
+          <div>
+            <h3 class="mb-3 text-2xl font-bold">Statistical Modeling &amp; Machine Learning</h3>
+            <p class="text-lg leading-relaxed">
+              scikit-learn • statsmodels • Exploratory Data Analysis •
+              Feature Engineering • Feature Scaling • Regression • Classification •
+              Bagging • Random Forest • Gradient Boosting •
+              Train/Test Validation • Cross-Validation • GridSearchCV •
+              Model Evaluation • Feature Importance
+            </p>
           </div>
-        </header>
 
-        <section class="resume-section" aria-labelledby="summary-heading">
-          <h2 id="summary-heading" class="resume-section-title">Project Manager</h2>
-          <p>
-            Process-driven <strong>Project Manager</strong> with 10 years of experience
-            leading high-impact concurrent initiatives, managing budgets, resolving
-            ambiguity, and controlling delivery risk. Highly skilled in project
-            execution from initiation to closing, logistics, event planning, and
-            business operations with data-driven decision-making and formal project
-            controls.
-          </p>
-        </section>
+          <div>
+            <h3 class="mb-3 text-2xl font-bold">Project Delivery &amp; Collaboration</h3>
+            <p class="text-lg leading-relaxed">
+              Jira • Git / GitHub • Microsoft Project • Excel • Word • PowerPoint •
+              Teams • Outlook • Google Workspace • Requirements Traceability •
+              Scope &amp; Schedule Baselines • RAID • Change Control •
+              Release Management • Technical Documentation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <section class="resume-section" aria-labelledby="capabilities-heading">
-          <h2 id="capabilities-heading" class="resume-section-title">Core Capabilities</h2>
-          <dl class="capability-list">
-            <div>
-              <dt>Project Delivery:</dt>
-              <dd>Planning &amp; Coordination | Scope, Schedule &amp; Cost Control | Waterfall &amp; Agile | Change Control | RAID</dd>
-            </div>
-            <div>
-              <dt>Business &amp; Stakeholders:</dt>
-              <dd>Requirements Gathering | Process Improvement | KPI Reporting | Dashboard Design</dd>
-            </div>
-            <div>
-              <dt>Tools:</dt>
-              <dd>Jira | GitHub | MS Excel, Word, Teams, Outlook, MS Project | Google Workspace | Python | SQL | Tableau | Forecasting</dd>
-            </div>
-          </dl>
-        </section>
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-12 text-3xl font-bold md:text-5xl">
+          Professional Experience
+        </h2>
 
-        <section class="resume-section" aria-labelledby="experience-heading">
-          <h2 id="experience-heading" class="resume-section-title">Professional Experience</h2>
-
-          <article class="resume-entry">
-            <div class="entry-header">
-              <h3><strong>Project Manager</strong><span class="entry-divider" aria-hidden="true"> | </span><span class="entry-organization">Horizon Line Productions, LLC</span></h3>
-              <p class="entry-date">Jan 2021 – Present</p>
+        <div class="space-y-16">
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Project Manager</h3>
+              <p class="text-lg font-semibold">
+                Horizon Line Productions, LLC — Dallas, TX
+              </p>
+              <p>Jan 2021 – Present</p>
             </div>
-            <ul class="resume-bullets">
+
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
               <li>
-                Established and managed an asset-backed commercial operations program
-                across mobility (Uber), hospitality (Airbnb, Turo), and technology
-                (Hivemapper, Dimo, Bitcoin) channels with a <strong>$180K annual budget</strong>,
-                averaging <strong>34% annual ROI</strong> across acquisition, deployment,
+                Established and managed an asset-backed commercial operations
+                program spanning mobility, hospitality, and technology channels
+                (Uber, Airbnb, Turo, Hivemapper, Dimo, and Bitcoin) with a
+                <strong>$180K annual budget</strong>, averaging
+                <strong>34% annual ROI</strong> across acquisition, deployment,
                 performance analysis, and benefits realization.
               </li>
+
               <li>
-                Governed scope, vendor coordination, asset utilization, customer issues,
-                and delivery risks across concurrent revenue channels using KPI reporting
-                and structured project controls.
+                Governed scope, vendor coordination, asset utilization,
+                customer issues, and delivery risks across concurrent revenue
+                channels, using financial reporting, pricing and platform
+                analytics, utilization metrics, and structured project controls
+                to guide operational decisions.
+              </li>
+
+              <li>
+                Managed the asset lifecycle from planning and procurement
+                through deployment, ongoing operations, maintenance, and
+                retirement. Evaluated performance trends, corrective actions,
+                capital-recovery strategies, and portfolio optimization
+                opportunities.
               </li>
             </ul>
           </article>
 
-          <article class="resume-entry">
-            <div class="entry-header">
-              <h3><strong>Project Manager</strong><span class="entry-divider" aria-hidden="true"> | </span><span class="entry-organization">Tapped Out Gaming, LLC</span></h3>
-              <p class="entry-date">Jun 2016 – Jan 2021</p>
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Project Manager</h3>
+              <p class="text-lg font-semibold">
+                Tapped Out Gaming, LLC — Dallas, TX
+              </p>
+              <p>Jun 2016 – Jan 2021</p>
             </div>
-            <ul class="resume-bullets">
+
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
               <li>
-                Directed 20+ annual vendor acquisition campaigns ($60K budget per event)
-                across 33,000+ active SKUs, lifting per-event ROI by <strong>50% to $9K</strong>,
-                cutting post-processing time by <strong>25% to 3 days</strong>, and raising
-                inventory turns by <strong>25% to 10 per year</strong> through event SOPs
-                and repeatable pricing frameworks.
+                Directed <strong>20+ annual vendor acquisition campaigns</strong>
+                with $60K acquisition budgets per event and 33,000+ active SKUs,
+                using market pricing, acquisition costs, inventory depth,
+                and demand to inform purchasing, margin, and cash-flow decisions.
               </li>
+
               <li>
-                Standardized daily purchasing, resale valuation, team training, logistics,
-                and order fulfillment for an online collectibles retailer via Excel-based
-                SOPs, workflows, and automated inventory controls, reducing fulfillment
-                times and enabling acquisition expansion.
+                Increased per-event financial returns by <strong>50% to $9K</strong>,
+                reduced post-processing time by <strong>25% to 3 days</strong>,
+                and increased inventory turns by <strong>25% to 10 per year</strong>
+                through event SOPs and repeatable pricing frameworks.
+              </li>
+
+              <li>
+                Designed Excel-based valuation and inventory workflows using
+                VLOOKUP, pivot tables, market data, condition, acquisition costs,
+                and inventory levels to standardize purchasing and resale
+                pricing, automate inventory controls, and reconcile records.
+              </li>
+
+              <li>
+                Standardized purchasing, team training, logistics, and order
+                fulfillment for the online collectibles business. Used sales
+                reporting, inventory analysis, and financial reconciliation to
+                support forecasting, process efficiency, and acquisition expansion.
               </li>
             </ul>
           </article>
-        </section>
 
-        <section class="resume-section" aria-labelledby="leadership-heading">
-          <h2 id="leadership-heading" class="resume-section-title">Leadership &amp; Volunteer Experience</h2>
-
-          <article class="resume-entry">
-            <div class="entry-header">
-              <h3><strong>Corporate Outreach</strong><span class="entry-divider" aria-hidden="true"> | </span><span class="entry-organization">Project Management Institute (PMI) Fort Worth Chapter</span></h3>
-              <p class="entry-date">Oct 2026 – Present</p>
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Location / Training Manager</h3>
+              <p class="text-lg font-semibold">
+                Suicide Kings Entertainment — Atlanta, GA
+              </p>
+              <p>Jan 2012 – Jul 2014</p>
             </div>
-            <ul class="resume-bullets">
+
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
               <li>
-                Drafted a <strong>6-workstream</strong> chapter outreach and partnership program
-                proposal (54 preliminary requirements, KPI framework, and 12-month DMAIC
-                roadmap) aligning corporate sponsorship, certification development, ATP
-                transition, collegiate outreach, marketing automation, and analytics.
+                Oversaw nine locations and 30+ employees supporting
+                restaurant-based entertainment events, helping produce
+                approximately 18% average location growth over two years
+                while supporting marketing, revenue, and customer-satisfaction KPIs.
               </li>
             </ul>
           </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-          <article class="resume-entry">
-            <div class="entry-header">
-              <h3><strong>Will Call Registration Director</strong><span class="entry-divider" aria-hidden="true"> | </span><span class="entry-organization">MomoCon, LLC</span></h3>
-              <p class="entry-date">May 2017 – May 2022</p>
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-12 text-3xl font-bold md:text-5xl">
+          Selected Analytics &amp; Project Work
+        </h2>
+
+        <div class="space-y-12">
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">
+                <a href="/projects/trading-card-acquisition-pricing-inventory/">
+                  Trading Card Acquisition, Pricing &amp; Inventory Optimization
+                </a>
+              </h3>
+              <p class="text-lg font-semibold">Excel • Python / pandas • Procurement &amp; Data Quality</p>
             </div>
-            <ul class="resume-bullets">
-              <li>
-                <strong>Managed Will Call Registration department operations and scheduling</strong>
-                for multi-day conventions drawing up to 40,000 unique attendees, training
-                and directing 5+ volunteers.
-              </li>
-            </ul>
+            <p class="text-lg leading-relaxed">
+              Modernized a historical Excel decision-support workflow into a
+              reproducible Python reconciliation process that integrates
+              TCGplayer inventory with Trader Tools market pricing. Normalized
+              matching keys, validated many-to-one relationships, and applied
+              business rules without overwriting source records. Reconciled
+              <strong>4,257 of 4,368 historical records</strong> and retained
+              <strong>111 unresolved records</strong> as classified exceptions
+              for review. Produced a reusable script, validation notebook, and
+              auditable outputs.
+            </p>
           </article>
 
-          <article class="resume-entry">
-            <div class="entry-header">
-              <h3><strong>Registration Assistant Director</strong><span class="entry-divider" aria-hidden="true"> | </span><span class="entry-organization">DragonCon, LLC</span></h3>
-              <p class="entry-date">Sep 2021 – Sep 2022</p>
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">
+                <a href="/projects/british-airways-customer-review-dashboard/">
+                  British Airways Customer Review Dashboard
+                </a>
+              </h3>
+              <p class="text-lg font-semibold">Tableau • Business Intelligence • Customer Analytics</p>
             </div>
-            <ul class="resume-bullets">
+            <p class="text-lg leading-relaxed">
+              Built an interactive exploratory dashboard for
+              <strong>1,324 customer reviews</strong>, combining a geographic
+              reference table with review data, parameter-driven service
+              metrics, and filters for time, aircraft, traveler segment, and
+              seat class. Documented data-quality considerations and limitations
+              to support responsible comparison and operational decision-making.
+            </p>
+          </article>
+
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">
+                <a href="/projects/residential-property-value-prediction/">
+                  Residential Property Value Prediction
+                </a>
+              </h3>
+              <p class="text-lg font-semibold">Python • Jupyter • scikit-learn • Statistical Modeling</p>
+            </div>
+            <p class="text-lg leading-relaxed">
+              Reconstructed and validated the analytical workflow from a
+              University of North Texas group project using 211 residential
+              transactions from Ames, Iowa. Compared linear regression,
+              Bagging, Random Forest, and Gradient Boosting through
+              feature engineering, log transformations, a 70/30 train/test
+              split for ensemble models, 10-fold GridSearchCV, and
+              RMSE, MAE, and MAPE evaluation. Documented feature importance,
+              model-selection trade-offs, reproducibility, and limitations.
+            </p>
+          </article>
+
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">
+                <a href="https://github.com/jdylanbeckham/imf-reserve-analysis">
+                  IMF Reserve Analytics
+                </a>
+              </h3>
+              <p class="text-lg font-semibold">SQL • Google BigQuery • Tableau • Data Preparation</p>
+            </div>
+            <p class="text-lg leading-relaxed">
+              Rebuilt and validated a cloud-based analytical workflow for annual
+              IMF reserve data (2020–2023). Used SQL UNPIVOT to transform
+              year-based columns into analysis-ready records, distinguished
+              country observations from regional and institutional aggregates,
+              and documented measurement definitions before producing Tableau
+              rankings and time-series reporting. Preserved processed datasets
+              and version-controlled SQL as reproducible technical evidence.
+            </p>
+          </article>
+
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">
+                <a href="/ppad">
+                  Professional Portfolio &amp; Analytics Development (PPAD)
+                </a>
+              </h3>
+              <p class="text-lg font-semibold">Jira • Git / GitHub • Project Controls • Release Management</p>
+            </div>
+            <p class="text-lg leading-relaxed">
+              Planned and controlled a self-directed multi-release delivery
+              environment comprising <strong>283 activities</strong> and
+              <strong>65 approved requirements</strong>. Established scope,
+              schedule, risk, quality, change, decision, and release controls;
+              integrated Jira and Git/GitHub for work tracking, source
+              traceability, and delivery; and used an information radiator for
+              milestone, activity, and project-performance reporting.
+            </p>
+          </article>
+
+          <article>
+            <div class="mb-4 border-t pt-6">
+              <h3 class="text-2xl font-bold">RV Route Risk Analyzer</h3>
+              <p class="text-lg font-semibold">
+                Graduate Coursework • AI-Assisted Prototyping • Decision Support
+              </p>
+            </div>
+            <p class="text-lg leading-relaxed">
+              Used AI-assisted development to create a rule-based decision-support
+              prototype that translates vehicle dimensions, weight, and maximum
+              downhill grade into configurable risk flags, segment analysis, KPI
+              summaries, and elevation visualization. Supports demonstration
+              data and route-segment CSV inputs; live routing and production
+              deployment remain outside the prototype scope.
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-10 text-3xl font-bold md:text-5xl">
+          Education
+        </h2>
+
+        <div class="space-y-8 text-lg leading-relaxed">
+          <div>
+            <h3 class="text-2xl font-bold">University of North Texas</h3>
+            <p>Denton, TX</p>
+          </div>
+
+          <div>
+            <p class="font-bold">Master of Science, Business Analytics</p>
+            <p>Expected Graduation: June 2028</p>
+          </div>
+
+          <div>
+            <p class="font-bold">Bachelor of Applied Arts &amp; Sciences</p>
+            <p>Information Technologies, Data Analytics, &amp; Graphic Design</p>
+            <p>Graduated 2025</p>
+            <p>GPA: 3.66</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-10 text-3xl font-bold md:text-5xl">
+          Certifications &amp; Additional Training
+        </h2>
+
+        <ul class="space-y-4 text-lg leading-relaxed">
+          <li>
+            <strong>Project Management Professional (PMP)</strong>
+            — Project Management Institute, 2026
+            (<a href="https://www.credly.com/badges/b0ad57b2-db52-42a6-84e5-a6ac41c052c9/public_url">Digital Credential</a>)
+          </li>
+          <li>
+            <strong>Certified Associate in Project Management (CAPM)</strong>
+            — Project Management Institute, earned 2026
+          </li>
+          <li>
+            <strong>Undergraduate Certificate in Data Analytics</strong>
+            — University of North Texas
+          </li>
+          <li>
+            <strong>Converged Infrastructure Associate</strong>
+            — VCE
+          </li>
+          <li>
+            <strong>Part 107 Remote Pilot sUAS</strong>
+            — Federal Aviation Administration, 2022
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="my-32">
+    <div class="container">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-12 text-3xl font-bold md:text-5xl">
+          Leadership &amp; Volunteer Experience
+        </h2>
+
+        <div class="space-y-12">
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Corporate Outreach</h3>
+              <p class="text-lg font-semibold">
+                Project Management Institute (PMI) Fort Worth Chapter
+              </p>
+              <p>Oct 2026 – Present</p>
+            </div>
+
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
               <li>
-                <strong>Managed Registration department operations</strong> for multi-day
-                convention drawing up to 75,000 unique attendees, training and directing
-                30+ volunteers.
+                Drafted a <strong>six-workstream</strong> chapter outreach and
+                partnership program proposal with 54 preliminary requirements,
+                a KPI framework, and a 12-month DMAIC roadmap. The proposed
+                initiatives align corporate sponsorship, certification
+                development, Authorized Training Partner transition, collegiate
+                outreach, marketing automation, and analytics.
               </li>
             </ul>
           </article>
-        </section>
 
-        <section class="resume-section" aria-labelledby="education-heading">
-          <h2 id="education-heading" class="resume-section-title">Education</h2>
-          <div class="resume-detail-row">
-            <p><strong>University of North Texas</strong> | M.S. Business Analytics</p>
-            <p class="entry-date">Expected Jun 2028</p>
-          </div>
-          <div class="resume-detail-row">
-            <p><strong>University of North Texas</strong> | B.A.A.S. - Information Technologies, Data Analytics, &amp; Graphic Design</p>
-            <p class="entry-date">2025</p>
-          </div>
-        </section>
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Will Call Registration Director</h3>
+              <p class="text-lg font-semibold">MomoCon, LLC — Atlanta, GA</p>
+              <p>May 2017 – May 2022</p>
+            </div>
 
-        <section class="resume-section" aria-labelledby="certifications-heading">
-          <h2 id="certifications-heading" class="resume-section-title">Certifications</h2>
-          <div class="resume-detail-row">
-            <p><strong>Project Management Institute</strong> | <a href="https://www.credly.com/badges/b0ad57b2-db52-42a6-84e5-a6ac41c052c9/public_url">PMP</a></p>
-            <p class="entry-date">2026</p>
-          </div>
-          <div class="resume-detail-row">
-            <p><strong>Federal Aviation Administration</strong> | <a href="https://amsrvs.registry.faa.gov/airmeninquiry/">Part 107 Remote Pilot sUAS</a></p>
-            <p class="entry-date">2022</p>
-          </div>
-        </section>
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
+              <li>
+                Managed Will Call Registration department operations and
+                scheduling for multi-day conventions drawing up to
+                40,000 unique attendees, training and directing 5+ volunteers.
+                Coordinated issue resolution and operational continuity during
+                peak registration periods.
+              </li>
+            </ul>
+          </article>
+
+          <article>
+            <div class="mb-6 border-t pt-6">
+              <h3 class="text-2xl font-bold">Registration Assistant Director</h3>
+              <p class="text-lg font-semibold">DragonCon, LLC — Atlanta, GA</p>
+              <p>Sep 2021 – Sep 2022</p>
+            </div>
+
+            <ul class="list-disc space-y-4 pl-6 text-lg leading-relaxed">
+              <li>
+                Managed Registration department operations for a multi-day
+                convention drawing up to 75,000 unique attendees, training
+                and directing 30+ volunteers. Supported escalation, onsite
+                issue resolution, and coordination with department leadership.
+              </li>
+            </ul>
+          </article>
+        </div>
       </div>
     </div>
   </section>
 </DefaultLayout>
 
 <style lang="scss">
-  .resume-document {
-    max-width: 66rem;
-    font-size: clamp(1rem, 1.5vw, 1.125rem);
-    line-height: 1.65;
-  }
-
-  .resume-header {
-    padding-bottom: 2rem;
-    text-align: center;
-  }
-
-  .resume-name {
-    margin-bottom: 1.25rem;
-    font-size: clamp(2.5rem, 6vw, 4.75rem);
-    font-weight: 700;
-    line-height: 1.12;
-  }
-
   .text-gradient {
     background: linear-gradient(
       315deg,
@@ -222,150 +530,5 @@ import { Link } from 'accessible-astro-components'
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-  }
-
-  .resume-contact,
-  .resume-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.45rem 1.25rem;
-    margin-top: 0.4rem;
-  }
-
-  .resume-contact a {
-    overflow-wrap: anywhere;
-  }
-
-  .resume-contact a,
-  .resume-detail-row a,
-  .resume-download {
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-  }
-
-  .resume-actions {
-    margin-top: 1.6rem;
-    gap: 1rem;
-  }
-
-  .resume-download {
-    display: inline-block;
-    padding: 0.6rem 0;
-    font-weight: 600;
-  }
-
-  .resume-section {
-    padding: 1.25rem 0 1.6rem;
-    border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent);
-  }
-
-  .resume-section-title {
-    margin: 0 0 0.85rem;
-    font-size: clamp(1.25rem, 2.5vw, 1.65rem);
-    font-weight: 700;
-    line-height: 1.3;
-    text-transform: uppercase;
-    text-align: center;
-  }
-
-  .capability-list {
-    display: grid;
-    gap: 0.35rem;
-    margin: 0;
-  }
-
-  .capability-list dt,
-  .capability-list dd {
-    display: inline;
-  }
-
-  .capability-list dt {
-    font-weight: 700;
-  }
-
-  .capability-list dd {
-    margin-left: 0.35rem;
-  }
-
-  .resume-entry + .resume-entry {
-    margin-top: 1.2rem;
-  }
-
-  .entry-header,
-  .resume-detail-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.25rem 1.5rem;
-  }
-
-  .entry-header h3 {
-    flex: 1 1 20rem;
-    margin: 0;
-    font-size: inherit;
-    font-weight: 400;
-    line-height: 1.45;
-  }
-
-  .entry-date {
-    margin: 0;
-    font-variant-numeric: tabular-nums;
-    font-size: 0.94em;
-    white-space: nowrap;
-  }
-
-  .resume-bullets {
-    margin: 0.45rem 0 0;
-    padding-left: 1.35rem;
-    list-style: disc;
-  }
-
-  .resume-bullets li + li {
-    margin-top: 0.35rem;
-  }
-
-  .resume-detail-row {
-    margin-bottom: 0.4rem;
-  }
-
-  .resume-detail-row p:first-child {
-    flex: 1 1 20rem;
-    margin: 0;
-  }
-
-  @media (max-width: 600px) {
-    .resume-header {
-      padding-bottom: 1.5rem;
-    }
-
-    .entry-header,
-    .resume-detail-row {
-      display: block;
-    }
-
-    .entry-organization {
-      display: block;
-    }
-
-    .entry-divider {
-      display: none;
-    }
-
-    .entry-date {
-      white-space: normal;
-      margin-top: 0.1rem;
-      font-size: 0.88em;
-    }
-
-    .resume-section-title {
-      text-align: left;
-    }
-
-    .resume-section {
-      padding: 1rem 0 1.25rem;
-    }
   }
 </style>
